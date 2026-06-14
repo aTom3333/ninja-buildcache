@@ -1,0 +1,6 @@
+[submodule "ninja"]
+	path = ninja
+	url = git@github.com:aTom3333/ninja.git
+[submodule "buildcache"]
+	path = buildcache
+	url = git@gitlab.com:aTom3333/buildcache.git
